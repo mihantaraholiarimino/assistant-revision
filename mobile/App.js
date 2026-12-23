@@ -5,7 +5,7 @@ import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { File } from 'expo-file-system';
 import { fetch } from 'expo/fetch';
 import { useHistorique } from './historique';
-import Quiz from './quiz';
+import Quiz from './Quiz';
 
 
 const API = 'http://192.168.0.143:8000';

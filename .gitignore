@@ -3,3 +3,5 @@
 *.pdf
 index/
 __pycache__/
+mobile/.claude/
+mobile/AGENTS.md
