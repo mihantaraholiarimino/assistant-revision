@@ -15,3 +15,8 @@ React Native (Expo), Python, FastAPI, ChromaDB, Sentence Transformers, Gemini
 2. Créer `.env` avec `GEMINI_API_KEY=...`
 3. `uvicorn api:app --host 0.0.0.0 --port 8000`
 4. Dans `mobile` : mettre l'IP du PC dans `App.js`, puis `npm install` et `npx expo start`
+
+
+## Aperçu
+
+<img src="captures/reponse.png" width="250"> <img src="captures/extrait.png" width="250"> <img src="captures/quiz.png" width="250">
