@@ -20,3 +20,9 @@ React Native (Expo), Python, FastAPI, ChromaDB, Sentence Transformers, Gemini
 ## Aperçu
 
 <img src="captures/reponse.png" width="250"> <img src="captures/extrait.png" width="250"> <img src="captures/quiz.png" width="250">
+
+## Démo
+
+
+https://github.com/user-attachments/assets/ce4ca4a1-ac79-4eba-936d-3d8b876a9f4f
+
