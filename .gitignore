@@ -1,0 +1,5 @@
+.env
+.venv/
+*.pdf
+index/
+__pycache__/
